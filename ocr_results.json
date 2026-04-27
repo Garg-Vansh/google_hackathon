@@ -1,0 +1,1102 @@
+[
+    {
+        "image": "synthetic_data\\images\\0.png",
+        "ground_truth": {
+            "location": "North Brandonberg",
+            "issue": "water shortage",
+            "urgency": "low",
+            "people_affected": 18,
+            "image": "synthetic_data\\images\\0.png"
+        },
+        "extracted_text": "Localion: North Brandonberg Issue: water shorage Urgency. Iow People aifected: 18"
+    },
+    {
+        "image": "synthetic_data\\images\\1.png",
+        "ground_truth": {
+            "location": "Aliceland",
+            "issue": "food shortage",
+            "urgency": "medium",
+            "people_affected": 254,
+            "image": "synthetic_data\\images\\1.png"
+        },
+        "extracted_text": "Location: Aliceland Issue: food shorlage Urgency: medium People atfecled: 254"
+    },
+    {
+        "image": "synthetic_data\\images\\2.png",
+        "ground_truth": {
+            "location": "Nicoleshire",
+            "issue": "water shortage",
+            "urgency": "low",
+            "people_affected": 292,
+            "image": "synthetic_data\\images\\2.png"
+        },
+        "extracted_text": "Location: Nicoleshire Issue; waler shortage Urgency: Iow People affected: 292"
+    },
+    {
+        "image": "synthetic_data\\images\\3.png",
+        "ground_truth": {
+            "location": "Wilsonbury",
+            "issue": "medical emergency",
+            "urgency": "high",
+            "people_affected": 21,
+            "image": "synthetic_data\\images\\3.png"
+        },
+        "extracted_text": "Location: Wilsonbury Issue: miedical ernergency Urgency: nigh People affected: 21"
+    },
+    {
+        "image": "synthetic_data\\images\\4.png",
+        "ground_truth": {
+            "location": "Jonesfurt",
+            "issue": "water shortage",
+            "urgency": "low",
+            "people_affected": 484,
+            "image": "synthetic_data\\images\\4.png"
+        },
+        "extracted_text": "Location: Jonesturt Issue: waier shortage Urgency: iow People affectec: 484"
+    },
+    {
+        "image": "synthetic_data\\images\\5.png",
+        "ground_truth": {
+            "location": "New Theresa",
+            "issue": "water shortage",
+            "urgency": "medium",
+            "people_affected": 31,
+            "image": "synthetic_data\\images\\5.png"
+        },
+        "extracted_text": "Location: New Theresa Issue: waler snortage Urgency: medium People affecled: 31"
+    },
+    {
+        "image": "synthetic_data\\images\\6.png",
+        "ground_truth": {
+            "location": "South Katelynport",
+            "issue": "water shortage",
+            "urgency": "low",
+            "people_affected": 399,
+            "image": "synthetic_data\\images\\6.png"
+        },
+        "extracted_text": "Location: South Katelynport Issue: waier shortege Urgency: Iow People affected: 399"
+    },
+    {
+        "image": "synthetic_data\\images\\7.png",
+        "ground_truth": {
+            "location": "Lake Johnbury",
+            "issue": "water shortage",
+            "urgency": "medium",
+            "people_affected": 201,
+            "image": "synthetic_data\\images\\7.png"
+        },
+        "extracted_text": "Location: Lake Johnbury Issue: water shortage Urgency: medium People aifecled: 201"
+    },
+    {
+        "image": "synthetic_data\\images\\8.png",
+        "ground_truth": {
+            "location": "North Taylorbury",
+            "issue": "electricity issue",
+            "urgency": "medium",
+            "people_affected": 325,
+            "image": "synthetic_data\\images\\8.png"
+        },
+        "extracted_text": "Location: Nortn Taylorbury Issue: electricity issue Urgency: medixim People affected: 325"
+    },
+    {
+        "image": "synthetic_data\\images\\9.png",
+        "ground_truth": {
+            "location": "Port Stephanieburgh",
+            "issue": "medical emergency",
+            "urgency": "high",
+            "people_affected": 68,
+            "image": "synthetic_data\\images\\9.png"
+        },
+        "extracted_text": "Localion: Pont Stephanieburgh Issue\" medical emergency Urgency: high People affected: 68"
+    },
+    {
+        "image": "synthetic_data\\images\\10.png",
+        "ground_truth": {
+            "location": "West William",
+            "issue": "flood damage",
+            "urgency": "medium",
+            "people_affected": 38,
+            "image": "synthetic_data\\images\\10.png"
+        },
+        "extracted_text": "Location Wesi WNilliam) Issue: flood damage Urgency: medium People aflectea: 38"
+    },
+    {
+        "image": "synthetic_data\\images\\11.png",
+        "ground_truth": {
+            "location": "Olsonview",
+            "issue": "electricity issue",
+            "urgency": "low",
+            "people_affected": 170,
+            "image": "synthetic_data\\images\\11.png"
+        },
+        "extracted_text": "Location: Olsonview Issue: eleciricity issue Urgency: Iow People aifected: 170"
+    },
+    {
+        "image": "synthetic_data\\images\\12.png",
+        "ground_truth": {
+            "location": "New Bruce",
+            "issue": "food shortage",
+            "urgency": "high",
+            "people_affected": 247,
+            "image": "synthetic_data\\images\\12.png"
+        },
+        "extracted_text": "Location: New Bruce Issue: food shortage Urgency: high People affected: 247"
+    },
+    {
+        "image": "synthetic_data\\images\\13.png",
+        "ground_truth": {
+            "location": "Lake William",
+            "issue": "electricity issue",
+            "urgency": "high",
+            "people_affected": 394,
+            "image": "synthetic_data\\images\\13.png"
+        },
+        "extracted_text": "Location: Lake William Issue: electricity issue Urgency: high People alfectea: 394"
+    },
+    {
+        "image": "synthetic_data\\images\\14.png",
+        "ground_truth": {
+            "location": "Lake Donnaborough",
+            "issue": "food shortage",
+            "urgency": "medium",
+            "people_affected": 300,
+            "image": "synthetic_data\\images\\14.png"
+        },
+        "extracted_text": "Location: Lake Donnahorouch Issue   (ood shortage Urgency: medium People ailectea: 300"
+    },
+    {
+        "image": "synthetic_data\\images\\15.png",
+        "ground_truth": {
+            "location": "Lake Troy",
+            "issue": "electricity issue",
+            "urgency": "high",
+            "people_affected": 297,
+            "image": "synthetic_data\\images\\15.png"
+        },
+        "extracted_text": "Localion: Lake Issue. electricity issue Urgency: nigh People aftected: 297 Troy"
+    },
+    {
+        "image": "synthetic_data\\images\\16.png",
+        "ground_truth": {
+            "location": "South Nicole",
+            "issue": "medical emergency",
+            "urgency": "medium",
+            "people_affected": 203,
+            "image": "synthetic_data\\images\\16.png"
+        },
+        "extracted_text": "Localion; Soulh Nicoie Issue: medical eineigency Urgency: medium Peopie affected: 203"
+    },
+    {
+        "image": "synthetic_data\\images\\17.png",
+        "ground_truth": {
+            "location": "East William",
+            "issue": "electricity issue",
+            "urgency": "medium",
+            "people_affected": 382,
+            "image": "synthetic_data\\images\\17.png"
+        },
+        "extracted_text": "Location: East William Issue; eleciricity isslie Urgercy: medium People afiected: 382"
+    },
+    {
+        "image": "synthetic_data\\images\\18.png",
+        "ground_truth": {
+            "location": "Danielchester",
+            "issue": "flood damage",
+            "urgency": "high",
+            "people_affected": 127,
+            "image": "synthetic_data\\images\\18.png"
+        },
+        "extracted_text": "Location; Danielchester Issue: Ilcod damage Uigency: high People affecied: 127"
+    },
+    {
+        "image": "synthetic_data\\images\\19.png",
+        "ground_truth": {
+            "location": "Pereztown",
+            "issue": "flood damage",
+            "urgency": "high",
+            "people_affected": 206,
+            "image": "synthetic_data\\images\\19.png"
+        },
+        "extracted_text": "Location: Pereziown Issue: flood damage Urgencv: high People aflected: 206"
+    },
+    {
+        "image": "synthetic_data\\images\\20.png",
+        "ground_truth": {
+            "location": "Daltonmouth",
+            "issue": "medical emergency",
+            "urgency": "low",
+            "people_affected": 140,
+            "image": "synthetic_data\\images\\20.png"
+        },
+        "extracted_text": "Location: Dallonmouth Issue: medical emergency Urgency: Iow Peopie alfected: 140"
+    },
+    {
+        "image": "synthetic_data\\images\\21.png",
+        "ground_truth": {
+            "location": "North Stephen",
+            "issue": "flood damage",
+            "urgency": "medium",
+            "people_affected": 115,
+            "image": "synthetic_data\\images\\21.png"
+        },
+        "extracted_text": "Location: Norih Stephen Issue: flood damage Urgercy: mediumn People alfected: 115"
+    },
+    {
+        "image": "synthetic_data\\images\\22.png",
+        "ground_truth": {
+            "location": "Harrisonfurt",
+            "issue": "water shortage",
+            "urgency": "high",
+            "people_affected": 453,
+            "image": "synthetic_data\\images\\22.png"
+        },
+        "extracted_text": "Location: Harrisonfurt Issue: waler shortage Urgency: high People alfected: 453"
+    },
+    {
+        "image": "synthetic_data\\images\\23.png",
+        "ground_truth": {
+            "location": "Huberfort",
+            "issue": "medical emergency",
+            "urgency": "medium",
+            "people_affected": 325,
+            "image": "synthetic_data\\images\\23.png"
+        },
+        "extracted_text": "Location: Huberon Issue: medical emergency Urgency: rediur People afiected: 325"
+    },
+    {
+        "image": "synthetic_data\\images\\24.png",
+        "ground_truth": {
+            "location": "Kimberlyfurt",
+            "issue": "medical emergency",
+            "urgency": "medium",
+            "people_affected": 373,
+            "image": "synthetic_data\\images\\24.png"
+        },
+        "extracted_text": "Location: Kimberlytur Issue: Inedical emergercy Urgency: rrecium People affected: 373"
+    },
+    {
+        "image": "synthetic_data\\images\\25.png",
+        "ground_truth": {
+            "location": "Aguilarshire",
+            "issue": "medical emergency",
+            "urgency": "medium",
+            "people_affected": 370,
+            "image": "synthetic_data\\images\\25.png"
+        },
+        "extracted_text": "Localion: Aguilarshire Issue: medical emergency Urgericy: medium Peopie alfected: 370"
+    },
+    {
+        "image": "synthetic_data\\images\\26.png",
+        "ground_truth": {
+            "location": "Reynoldsview",
+            "issue": "water shortage",
+            "urgency": "medium",
+            "people_affected": 27,
+            "image": "synthetic_data\\images\\26.png"
+        },
+        "extracted_text": "Location: Reynoldsview Issue: waler shorage Urgency: medium People affected: 27"
+    },
+    {
+        "image": "synthetic_data\\images\\27.png",
+        "ground_truth": {
+            "location": "Ginaside",
+            "issue": "water shortage",
+            "urgency": "low",
+            "people_affected": 396,
+            "image": "synthetic_data\\images\\27.png"
+        },
+        "extracted_text": "Location: Ginaside Issue: water shorlage Urgency: Iow People affected: 396"
+    },
+    {
+        "image": "synthetic_data\\images\\28.png",
+        "ground_truth": {
+            "location": "South Anthonymouth",
+            "issue": "water shortage",
+            "urgency": "high",
+            "people_affected": 338,
+            "image": "synthetic_data\\images\\28.png"
+        },
+        "extracted_text": "Locaticn: South Anthonymouth Issue: waler shortage Urgency: high Peoole aifected: 338"
+    },
+    {
+        "image": "synthetic_data\\images\\29.png",
+        "ground_truth": {
+            "location": "East Pedro",
+            "issue": "medical emergency",
+            "urgency": "low",
+            "people_affected": 349,
+            "image": "synthetic_data\\images\\29.png"
+        },
+        "extracted_text": "Location East Pedro Issue: medical emergency Urgency: low People affected: 349"
+    },
+    {
+        "image": "synthetic_data\\images\\30.png",
+        "ground_truth": {
+            "location": "South Stephen",
+            "issue": "food shortage",
+            "urgency": "medium",
+            "people_affected": 207,
+            "image": "synthetic_data\\images\\30.png"
+        },
+        "extracted_text": "Location: Soulh Stephen Issue: tood shoriage Urgency: medium People affected: 207"
+    },
+    {
+        "image": "synthetic_data\\images\\31.png",
+        "ground_truth": {
+            "location": "South Shannonmouth",
+            "issue": "electricity issue",
+            "urgency": "medium",
+            "people_affected": 476,
+            "image": "synthetic_data\\images\\31.png"
+        },
+        "extracted_text": "Location: South Shannonniouth Issue: electricity issue Urgency: mediun People affecled: 476"
+    },
+    {
+        "image": "synthetic_data\\images\\32.png",
+        "ground_truth": {
+            "location": "Lambertfort",
+            "issue": "food shortage",
+            "urgency": "medium",
+            "people_affected": 223,
+            "image": "synthetic_data\\images\\32.png"
+        },
+        "extracted_text": "Location: Lampertion Issue: food shortage Uigency: mediumn Peopie affected: 223"
+    },
+    {
+        "image": "synthetic_data\\images\\33.png",
+        "ground_truth": {
+            "location": "Lake Julieburgh",
+            "issue": "electricity issue",
+            "urgency": "high",
+            "people_affected": 34,
+            "image": "synthetic_data\\images\\33.png"
+        },
+        "extracted_text": "Location: Lake Juliebuirgti Issue: electricity issue Urgericy: righ People atfected: 34"
+    },
+    {
+        "image": "synthetic_data\\images\\34.png",
+        "ground_truth": {
+            "location": "Michellestad",
+            "issue": "food shortage",
+            "urgency": "low",
+            "people_affected": 165,
+            "image": "synthetic_data\\images\\34.png"
+        },
+        "extracted_text": "Location; Michellesiad Issue: food shortage Urgency: low People affected: 165"
+    },
+    {
+        "image": "synthetic_data\\images\\35.png",
+        "ground_truth": {
+            "location": "Amyborough",
+            "issue": "flood damage",
+            "urgency": "high",
+            "people_affected": 70,
+            "image": "synthetic_data\\images\\35.png"
+        },
+        "extracted_text": "Location: Amyborough Issue: flood damage Urgericy: fiigh People alfected: 70"
+    },
+    {
+        "image": "synthetic_data\\images\\36.png",
+        "ground_truth": {
+            "location": "Sonyamouth",
+            "issue": "flood damage",
+            "urgency": "low",
+            "people_affected": 464,
+            "image": "synthetic_data\\images\\36.png"
+        },
+        "extracted_text": "Location: Soryamouth Issue: flood damage Urgency: Iow Peopie affected: 404"
+    },
+    {
+        "image": "synthetic_data\\images\\37.png",
+        "ground_truth": {
+            "location": "Timothyton",
+            "issue": "flood damage",
+            "urgency": "low",
+            "people_affected": 21,
+            "image": "synthetic_data\\images\\37.png"
+        },
+        "extracted_text": "Location: Timolhyion Issue: flood daiage Urgency: low People affected: 21"
+    },
+    {
+        "image": "synthetic_data\\images\\38.png",
+        "ground_truth": {
+            "location": "New Jacqueline",
+            "issue": "electricity issue",
+            "urgency": "low",
+            "people_affected": 136,
+            "image": "synthetic_data\\images\\38.png"
+        },
+        "extracted_text": "Location: New lacqueline Issue; elecliicity issue Urgency: Iow Pecple affected: 136"
+    },
+    {
+        "image": "synthetic_data\\images\\39.png",
+        "ground_truth": {
+            "location": "Coxland",
+            "issue": "medical emergency",
+            "urgency": "low",
+            "people_affected": 16,
+            "image": "synthetic_data\\images\\39.png"
+        },
+        "extracted_text": "Location; Coxland Issue: medical emergency Urgency: low People affected: 16"
+    },
+    {
+        "image": "synthetic_data\\images\\40.png",
+        "ground_truth": {
+            "location": "Joshire",
+            "issue": "flood damage",
+            "urgency": "low",
+            "people_affected": 412,
+            "image": "synthetic_data\\images\\40.png"
+        },
+        "extracted_text": "Location; Joshire Issue: (lood aamage Urgency: low People affeclea: 412"
+    },
+    {
+        "image": "synthetic_data\\images\\41.png",
+        "ground_truth": {
+            "location": "Michaelchester",
+            "issue": "medical emergency",
+            "urgency": "low",
+            "people_affected": 475,
+            "image": "synthetic_data\\images\\41.png"
+        },
+        "extracted_text": "Location: Michaelchester Issue. medical emergency Urgercy: Iow People aifectea: 475"
+    },
+    {
+        "image": "synthetic_data\\images\\42.png",
+        "ground_truth": {
+            "location": "Myerston",
+            "issue": "flood damage",
+            "urgency": "low",
+            "people_affected": 365,
+            "image": "synthetic_data\\images\\42.png"
+        },
+        "extracted_text": "Location: Myerston Issue: ilood damnage Urgency: Iow People affected: 305"
+    },
+    {
+        "image": "synthetic_data\\images\\43.png",
+        "ground_truth": {
+            "location": "Hollandborough",
+            "issue": "food shortage",
+            "urgency": "high",
+            "people_affected": 59,
+            "image": "synthetic_data\\images\\43.png"
+        },
+        "extracted_text": "Location: Hollaridborough Issue: food shortage Urgency: high People affecled: 59"
+    },
+    {
+        "image": "synthetic_data\\images\\44.png",
+        "ground_truth": {
+            "location": "Brittanytown",
+            "issue": "food shortage",
+            "urgency": "low",
+            "people_affected": 217,
+            "image": "synthetic_data\\images\\44.png"
+        },
+        "extracted_text": "Location: Briltanytown Issue: {ood shortage Urgency: Iow People afiected: 217"
+    },
+    {
+        "image": "synthetic_data\\images\\45.png",
+        "ground_truth": {
+            "location": "West Lynn",
+            "issue": "food shortage",
+            "urgency": "high",
+            "people_affected": 104,
+            "image": "synthetic_data\\images\\45.png"
+        },
+        "extracted_text": "Location West Issue: food shortage Urgency: high People aifected: 104 Lynn"
+    },
+    {
+        "image": "synthetic_data\\images\\46.png",
+        "ground_truth": {
+            "location": "East Bradley",
+            "issue": "water shortage",
+            "urgency": "high",
+            "people_affected": 63,
+            "image": "synthetic_data\\images\\46.png"
+        },
+        "extracted_text": "Localion: East Bradley Issue: water shortage Urgercy: high People affected: 63"
+    },
+    {
+        "image": "synthetic_data\\images\\47.png",
+        "ground_truth": {
+            "location": "New Tammy",
+            "issue": "electricity issue",
+            "urgency": "high",
+            "people_affected": 310,
+            "image": "synthetic_data\\images\\47.png"
+        },
+        "extracted_text": "Location: New Tammy Issue: electricity issue Urgency: high People affected: 310"
+    },
+    {
+        "image": "synthetic_data\\images\\48.png",
+        "ground_truth": {
+            "location": "New Carriefort",
+            "issue": "medical emergency",
+            "urgency": "medium",
+            "people_affected": 25,
+            "image": "synthetic_data\\images\\48.png"
+        },
+        "extracted_text": "Location: New Camrefont Issue: merical emergericy Urgency: medium People affected: 25"
+    },
+    {
+        "image": "synthetic_data\\images\\49.png",
+        "ground_truth": {
+            "location": "Jenniferberg",
+            "issue": "electricity issue",
+            "urgency": "high",
+            "people_affected": 339,
+            "image": "synthetic_data\\images\\49.png"
+        },
+        "extracted_text": "Lecation: Jenniferberg Issue: electricity issue Urgency: high People affected: 339"
+    },
+    {
+        "image": "synthetic_data\\images\\50.png",
+        "ground_truth": {
+            "location": "South Catherinefurt",
+            "issue": "flood damage",
+            "urgency": "high",
+            "people_affected": 145,
+            "image": "synthetic_data\\images\\50.png"
+        },
+        "extracted_text": "Location: South Catherinefurt Issue: flood damage Urgercy: high People affected: 145"
+    },
+    {
+        "image": "synthetic_data\\images\\51.png",
+        "ground_truth": {
+            "location": "Woodborough",
+            "issue": "water shortage",
+            "urgency": "medium",
+            "people_affected": 460,
+            "image": "synthetic_data\\images\\51.png"
+        },
+        "extracted_text": "Location: Woodborougn Issue; waler shortage Urgency: medium People atfected: 480"
+    },
+    {
+        "image": "synthetic_data\\images\\52.png",
+        "ground_truth": {
+            "location": "Kimberlyview",
+            "issue": "water shortage",
+            "urgency": "high",
+            "people_affected": 330,
+            "image": "synthetic_data\\images\\52.png"
+        },
+        "extracted_text": "Location  Kimperlyview Issue: water shorlage Urgency: tigh People affected: 330"
+    },
+    {
+        "image": "synthetic_data\\images\\53.png",
+        "ground_truth": {
+            "location": "Bentleyside",
+            "issue": "food shortage",
+            "urgency": "medium",
+            "people_affected": 116,
+            "image": "synthetic_data\\images\\53.png"
+        },
+        "extracted_text": "Location: Bentleyside Issue: food shortage Urgencv: miedium People affected: 416"
+    },
+    {
+        "image": "synthetic_data\\images\\54.png",
+        "ground_truth": {
+            "location": "North James",
+            "issue": "electricity issue",
+            "urgency": "medium",
+            "people_affected": 66,
+            "image": "synthetic_data\\images\\54.png"
+        },
+        "extracted_text": "Location; North lames Issue; electricity issue Urgency: medium People alfected: 66"
+    },
+    {
+        "image": "synthetic_data\\images\\55.png",
+        "ground_truth": {
+            "location": "Port Kurt",
+            "issue": "food shortage",
+            "urgency": "medium",
+            "people_affected": 125,
+            "image": "synthetic_data\\images\\55.png"
+        },
+        "extracted_text": "Localion: Pon Kurt Issue: food shortage Urgency: meditm People alfected: 125"
+    },
+    {
+        "image": "synthetic_data\\images\\56.png",
+        "ground_truth": {
+            "location": "Thomasside",
+            "issue": "medical emergency",
+            "urgency": "low",
+            "people_affected": 395,
+            "image": "synthetic_data\\images\\56.png"
+        },
+        "extracted_text": "Location: Thomesside Issue: medical emergency Urgency: low People aitected: 395"
+    },
+    {
+        "image": "synthetic_data\\images\\57.png",
+        "ground_truth": {
+            "location": "Chavezport",
+            "issue": "water shortage",
+            "urgency": "medium",
+            "people_affected": 106,
+            "image": "synthetic_data\\images\\57.png"
+        },
+        "extracted_text": "Location; Chavezport Issue: water shoitage Urgency: medium People atfecied: 106"
+    },
+    {
+        "image": "synthetic_data\\images\\58.png",
+        "ground_truth": {
+            "location": "East Jacob",
+            "issue": "medical emergency",
+            "urgency": "low",
+            "people_affected": 327,
+            "image": "synthetic_data\\images\\58.png"
+        },
+        "extracted_text": "Location: East Jacob Issue: medical emergency Urgency: iow People atfecled: 327"
+    },
+    {
+        "image": "synthetic_data\\images\\59.png",
+        "ground_truth": {
+            "location": "Mitchellland",
+            "issue": "electricity issue",
+            "urgency": "low",
+            "people_affected": 206,
+            "image": "synthetic_data\\images\\59.png"
+        },
+        "extracted_text": "Location: Milchellland Issue: electricity iSSue Urgency: low People aifected: 206"
+    },
+    {
+        "image": "synthetic_data\\images\\60.png",
+        "ground_truth": {
+            "location": "Nicholshaven",
+            "issue": "flood damage",
+            "urgency": "medium",
+            "people_affected": 286,
+            "image": "synthetic_data\\images\\60.png"
+        },
+        "extracted_text": "Location: Nickolshaven Issue: iood damage Urgency: medium People affected: 286"
+    },
+    {
+        "image": "synthetic_data\\images\\61.png",
+        "ground_truth": {
+            "location": "Martinshire",
+            "issue": "water shortage",
+            "urgency": "high",
+            "people_affected": 370,
+            "image": "synthetic_data\\images\\61.png"
+        },
+        "extracted_text": "Location: Martinshire Issue: waler shortage Urgency: hign People aftected: 370"
+    },
+    {
+        "image": "synthetic_data\\images\\62.png",
+        "ground_truth": {
+            "location": "East Gerald",
+            "issue": "medical emergency",
+            "urgency": "high",
+            "people_affected": 145,
+            "image": "synthetic_data\\images\\62.png"
+        },
+        "extracted_text": "Location: East Gerale Issue: medlical erergency Urgency: highi People affected: 145"
+    },
+    {
+        "image": "synthetic_data\\images\\63.png",
+        "ground_truth": {
+            "location": "Lake Ericberg",
+            "issue": "electricity issue",
+            "urgency": "high",
+            "people_affected": 17,
+            "image": "synthetic_data\\images\\63.png"
+        },
+        "extracted_text": "Location: Lake Ericherg Issuc electricity issue Urgency: high People afiected: 17"
+    },
+    {
+        "image": "synthetic_data\\images\\64.png",
+        "ground_truth": {
+            "location": "South Debraport",
+            "issue": "electricity issue",
+            "urgency": "low",
+            "people_affected": 78,
+            "image": "synthetic_data\\images\\64.png"
+        },
+        "extracted_text": "Localion: Sourn Debrapor Issue: electricity issue Urgency low People alfected: 78"
+    },
+    {
+        "image": "synthetic_data\\images\\65.png",
+        "ground_truth": {
+            "location": "Port Kimberly",
+            "issue": "flood damage",
+            "urgency": "high",
+            "people_affected": 374,
+            "image": "synthetic_data\\images\\65.png"
+        },
+        "extracted_text": "Location: Port Kimberly Issue  llood daniage Urgency: high People afiected: 374"
+    },
+    {
+        "image": "synthetic_data\\images\\66.png",
+        "ground_truth": {
+            "location": "South Patriciaborough",
+            "issue": "electricity issue",
+            "urgency": "medium",
+            "people_affected": 388,
+            "image": "synthetic_data\\images\\66.png"
+        },
+        "extracted_text": "Location: South Palriciaborough Issue\" electricily issue Urgency: rredium People atfected: 388"
+    },
+    {
+        "image": "synthetic_data\\images\\67.png",
+        "ground_truth": {
+            "location": "Lake Kennethton",
+            "issue": "flood damage",
+            "urgency": "medium",
+            "people_affected": 56,
+            "image": "synthetic_data\\images\\67.png"
+        },
+        "extracted_text": "Location: Lake Kennethton Issue: {looc damage Urgency: medium People affected: 56"
+    },
+    {
+        "image": "synthetic_data\\images\\68.png",
+        "ground_truth": {
+            "location": "East Shannonburgh",
+            "issue": "food shortage",
+            "urgency": "medium",
+            "people_affected": 416,
+            "image": "synthetic_data\\images\\68.png"
+        },
+        "extracted_text": "Location: East Shannonburgn Issue: food shortage Urgency: medium People atfected: 416"
+    },
+    {
+        "image": "synthetic_data\\images\\69.png",
+        "ground_truth": {
+            "location": "East Caroline",
+            "issue": "food shortage",
+            "urgency": "high",
+            "people_affected": 161,
+            "image": "synthetic_data\\images\\69.png"
+        },
+        "extracted_text": "Localion: Easi Caroline Issue: Iood snoftage Urgency: nigh People affecled: 16/"
+    },
+    {
+        "image": "synthetic_data\\images\\70.png",
+        "ground_truth": {
+            "location": "Lake Marthaside",
+            "issue": "water shortage",
+            "urgency": "high",
+            "people_affected": 225,
+            "image": "synthetic_data\\images\\70.png"
+        },
+        "extracted_text": "Location: Lake Marthasice Issue: waler shortege Urgency: high Pecple affected: 225"
+    },
+    {
+        "image": "synthetic_data\\images\\71.png",
+        "ground_truth": {
+            "location": "South Brian",
+            "issue": "food shortage",
+            "urgency": "medium",
+            "people_affected": 430,
+            "image": "synthetic_data\\images\\71.png"
+        },
+        "extracted_text": "Location: Souin Bran Issue: fcod shortage Urgency: medium People aflected: 430"
+    },
+    {
+        "image": "synthetic_data\\images\\72.png",
+        "ground_truth": {
+            "location": "South Daniel",
+            "issue": "flood damage",
+            "urgency": "low",
+            "people_affected": 83,
+            "image": "synthetic_data\\images\\72.png"
+        },
+        "extracted_text": "Location  Soutn Daniel issue: flood damage Urgency: low People affected: 83"
+    },
+    {
+        "image": "synthetic_data\\images\\73.png",
+        "ground_truth": {
+            "location": "Scottburgh",
+            "issue": "flood damage",
+            "urgency": "medium",
+            "people_affected": 333,
+            "image": "synthetic_data\\images\\73.png"
+        },
+        "extracted_text": "Location; Scottburgh Issue: flood damiage Urgency: medium People affected: 333"
+    },
+    {
+        "image": "synthetic_data\\images\\74.png",
+        "ground_truth": {
+            "location": "Brendamouth",
+            "issue": "water shortage",
+            "urgency": "high",
+            "people_affected": 275,
+            "image": "synthetic_data\\images\\74.png"
+        },
+        "extracted_text": "Location: Brendamoutn Issue: water shortage Urgency: high People aftected: 275"
+    },
+    {
+        "image": "synthetic_data\\images\\75.png",
+        "ground_truth": {
+            "location": "West Carmen",
+            "issue": "flood damage",
+            "urgency": "medium",
+            "people_affected": 132,
+            "image": "synthetic_data\\images\\75.png"
+        },
+        "extracted_text": "Location: West Carmen Issue: ilood carrage Urgency: mediumn People atfected: 132"
+    },
+    {
+        "image": "synthetic_data\\images\\76.png",
+        "ground_truth": {
+            "location": "Morganchester",
+            "issue": "medical emergency",
+            "urgency": "medium",
+            "people_affected": 402,
+            "image": "synthetic_data\\images\\76.png"
+        },
+        "extracted_text": "Localion: Morganchester Issue: mcdical emergency Urgency: medium People atfected: 402"
+    },
+    {
+        "image": "synthetic_data\\images\\77.png",
+        "ground_truth": {
+            "location": "Port Michael",
+            "issue": "electricity issue",
+            "urgency": "medium",
+            "people_affected": 319,
+            "image": "synthetic_data\\images\\77.png"
+        },
+        "extracted_text": "Location: Port Michael Issue: electricity issve Urgency: medium People affectea: 319"
+    },
+    {
+        "image": "synthetic_data\\images\\78.png",
+        "ground_truth": {
+            "location": "Olsonbury",
+            "issue": "water shortage",
+            "urgency": "low",
+            "people_affected": 466,
+            "image": "synthetic_data\\images\\78.png"
+        },
+        "extracted_text": "Location: Olsonbury Issue: water shortage Urgency: low People affecied: 466"
+    },
+    {
+        "image": "synthetic_data\\images\\79.png",
+        "ground_truth": {
+            "location": "Michelletown",
+            "issue": "electricity issue",
+            "urgency": "high",
+            "people_affected": 226,
+            "image": "synthetic_data\\images\\79.png"
+        },
+        "extracted_text": "Location: Michelletown Issue: electricity issue Urgency: high People affected: 226"
+    },
+    {
+        "image": "synthetic_data\\images\\80.png",
+        "ground_truth": {
+            "location": "Hallmouth",
+            "issue": "food shortage",
+            "urgency": "low",
+            "people_affected": 36,
+            "image": "synthetic_data\\images\\80.png"
+        },
+        "extracted_text": "Location: Hailmouth Issue: food shortage Urgency: Iow People aftecled: 36"
+    },
+    {
+        "image": "synthetic_data\\images\\81.png",
+        "ground_truth": {
+            "location": "Port Coreybury",
+            "issue": "medical emergency",
+            "urgency": "low",
+            "people_affected": 418,
+            "image": "synthetic_data\\images\\81.png"
+        },
+        "extracted_text": "Location: Port Corevbury Issue: medical emeigency Urgency: low People affected: 418"
+    },
+    {
+        "image": "synthetic_data\\images\\82.png",
+        "ground_truth": {
+            "location": "East Brianland",
+            "issue": "medical emergency",
+            "urgency": "low",
+            "people_affected": 418,
+            "image": "synthetic_data\\images\\82.png"
+        },
+        "extracted_text": "Location: East Brianland Issue: medicai emergency Urgency: low People affected: 418"
+    },
+    {
+        "image": "synthetic_data\\images\\83.png",
+        "ground_truth": {
+            "location": "South Matthewport",
+            "issue": "electricity issue",
+            "urgency": "medium",
+            "people_affected": 450,
+            "image": "synthetic_data\\images\\83.png"
+        },
+        "extracted_text": "Location: South Maithewport Issue: eleciricity issue Urgercy: redium People affecled: 450"
+    },
+    {
+        "image": "synthetic_data\\images\\84.png",
+        "ground_truth": {
+            "location": "Wheelerbury",
+            "issue": "food shortage",
+            "urgency": "low",
+            "people_affected": 232,
+            "image": "synthetic_data\\images\\84.png"
+        },
+        "extracted_text": "Location: Wheelerbury Issue: food shortage Urgency: Iow People afiected: 232"
+    },
+    {
+        "image": "synthetic_data\\images\\85.png",
+        "ground_truth": {
+            "location": "West Kristenmouth",
+            "issue": "water shortage",
+            "urgency": "low",
+            "people_affected": 398,
+            "image": "synthetic_data\\images\\85.png"
+        },
+        "extracted_text": "Localion: West Kristenmoulh Issue: water shortage Urgency: Iow People affected: 398"
+    },
+    {
+        "image": "synthetic_data\\images\\86.png",
+        "ground_truth": {
+            "location": "Thompsonbury",
+            "issue": "medical emergency",
+            "urgency": "medium",
+            "people_affected": 405,
+            "image": "synthetic_data\\images\\86.png"
+        },
+        "extracted_text": "Localion: Thompsonbury Issue: medical emergency Urgency: nedium People affected: 405"
+    },
+    {
+        "image": "synthetic_data\\images\\87.png",
+        "ground_truth": {
+            "location": "North Ryanview",
+            "issue": "food shortage",
+            "urgency": "medium",
+            "people_affected": 232,
+            "image": "synthetic_data\\images\\87.png"
+        },
+        "extracted_text": "Location: North Ryanview Issue: fOOG shortage Urgency: medium People afiectea: 232"
+    },
+    {
+        "image": "synthetic_data\\images\\88.png",
+        "ground_truth": {
+            "location": "Dannytown",
+            "issue": "food shortage",
+            "urgency": "medium",
+            "people_affected": 440,
+            "image": "synthetic_data\\images\\88.png"
+        },
+        "extracted_text": "Lecation: Dannytown Issue: food shortage Urgency: medium People airected: 440"
+    },
+    {
+        "image": "synthetic_data\\images\\89.png",
+        "ground_truth": {
+            "location": "East Adamfurt",
+            "issue": "water shortage",
+            "urgency": "low",
+            "people_affected": 262,
+            "image": "synthetic_data\\images\\89.png"
+        },
+        "extracted_text": "Location: East Ademfunt Issue: water shorlage Urgency: low People alfected: 262"
+    },
+    {
+        "image": "synthetic_data\\images\\90.png",
+        "ground_truth": {
+            "location": "Michaelfort",
+            "issue": "food shortage",
+            "urgency": "low",
+            "people_affected": 499,
+            "image": "synthetic_data\\images\\90.png"
+        },
+        "extracted_text": "Locaiion: Michaemior Issue: food shortage Urgercy: Iow People afiected: 499"
+    },
+    {
+        "image": "synthetic_data\\images\\91.png",
+        "ground_truth": {
+            "location": "South James",
+            "issue": "food shortage",
+            "urgency": "low",
+            "people_affected": 55,
+            "image": "synthetic_data\\images\\91.png"
+        },
+        "extracted_text": "Location; South Jamnes Issue: food shortage Urgency\" Iow People afiected: 55"
+    },
+    {
+        "image": "synthetic_data\\images\\92.png",
+        "ground_truth": {
+            "location": "Garyton",
+            "issue": "electricity issue",
+            "urgency": "low",
+            "people_affected": 446,
+            "image": "synthetic_data\\images\\92.png"
+        },
+        "extracted_text": "Localion; Garyton Issue: electricity issue Urgency: Iow People affected: 446"
+    },
+    {
+        "image": "synthetic_data\\images\\93.png",
+        "ground_truth": {
+            "location": "Lake Kathy",
+            "issue": "electricity issue",
+            "urgency": "low",
+            "people_affected": 98,
+            "image": "synthetic_data\\images\\93.png"
+        },
+        "extracted_text": "Location: Lake Kathy Issue: electricity issue Urgency: low People affected: 98"
+    },
+    {
+        "image": "synthetic_data\\images\\94.png",
+        "ground_truth": {
+            "location": "Michaelside",
+            "issue": "food shortage",
+            "urgency": "high",
+            "people_affected": 436,
+            "image": "synthetic_data\\images\\94.png"
+        },
+        "extracted_text": "Localion: Micnaeiside Issue: food shortage Urgercy: high People afiectea: 436"
+    },
+    {
+        "image": "synthetic_data\\images\\95.png",
+        "ground_truth": {
+            "location": "Choiton",
+            "issue": "flood damage",
+            "urgency": "medium",
+            "people_affected": 31,
+            "image": "synthetic_data\\images\\95.png"
+        },
+        "extracted_text": "Location: Choiton Issue: Ilood damage Urgency: medium People affected: 31"
+    },
+    {
+        "image": "synthetic_data\\images\\96.png",
+        "ground_truth": {
+            "location": "West Donnaside",
+            "issue": "medical emergency",
+            "urgency": "low",
+            "people_affected": 186,
+            "image": "synthetic_data\\images\\96.png"
+        },
+        "extracted_text": "Location; West Donnaside Issue: medical emergency Urgency: low People affected: 186"
+    },
+    {
+        "image": "synthetic_data\\images\\97.png",
+        "ground_truth": {
+            "location": "Port Mitchell",
+            "issue": "medical emergency",
+            "urgency": "high",
+            "people_affected": 53,
+            "image": "synthetic_data\\images\\97.png"
+        },
+        "extracted_text": "Location; Port Mitchell Issue; medical cmergency Urgency: hign People affected; 53"
+    },
+    {
+        "image": "synthetic_data\\images\\98.png",
+        "ground_truth": {
+            "location": "Davidview",
+            "issue": "electricity issue",
+            "urgency": "low",
+            "people_affected": 313,
+            "image": "synthetic_data\\images\\98.png"
+        },
+        "extracted_text": "Location: Daviaview Issue: eleclricity issue Urgency: Iow People affected: 313"
+    },
+    {
+        "image": "synthetic_data\\images\\99.png",
+        "ground_truth": {
+            "location": "East Catherinestad",
+            "issue": "medical emergency",
+            "urgency": "medium",
+            "people_affected": 487,
+            "image": "synthetic_data\\images\\99.png"
+        },
+        "extracted_text": "Localion; Easl Catherinestad Issue: mnedical emergency Urgency: medium People affected: 487"
+    }
+]
